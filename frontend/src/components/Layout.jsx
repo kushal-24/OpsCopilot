@@ -1,6 +1,6 @@
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useTheme } from '../theme/theme'
-import { LayoutDashboard, Database, MessageSquare, FileText, ClipboardCheck, Settings, LogOut, Sun, Moon } from 'lucide-react'
+import { LayoutDashboard, Database, MessageSquare, FileText, Activity, ClipboardCheck, Settings, LogOut, Sun, Moon } from 'lucide-react'
 import { useAuth } from '../auth/auth.context'
 
 const NAV_ITEMS = [
@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { to: '/data', label: 'Data', icon: <Database size={20} /> },
   { to: '/chat', label: 'Chat', icon: <MessageSquare size={20} /> },
   { to: '/document', label: 'SOPs', icon: <FileText size={20} /> },
+  { to: '/monitor', label: 'Monitoring', icon: <Activity size={20} /> },
   { to: '/evals', label: 'Evaluations', icon: <ClipboardCheck size={20} /> },
 ]
 

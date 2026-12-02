@@ -3,9 +3,6 @@ services:
     build: ./backend
     ports:
       - "3000:3000"
-    volumes:
-      - ./backend:/app
-      - /app/node_modules
     environment:
       # Inside the compose network, containers reach each other by service name.
       CHROMA_URL: http://chroma:8000
@@ -16,9 +13,6 @@ services:
     build: ./frontend
     ports:
       - "5173:5173"
-    volumes:
-      - ./frontend:/app
-      - /app/node_modules
     stdin_open: true
     tty: true
   
